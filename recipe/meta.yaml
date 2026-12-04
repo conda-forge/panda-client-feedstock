@@ -1,5 +1,5 @@
 {% set name = "panda-client" %}
-{% set version = "2.8.0" %}
+{% set version = "2.9.1" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/PanDAWMS/{{ name }}/archive/refs/tags/{{ version }}.tar.gz
-  sha256: e280e92268e8ead101592fb827f73597526c70c705e1dd3a4e37fcb0fc24dabb
+  sha256: 8c2b6237bbfdaa8f2aa75b585cf07ec6b75a4c54b56880c738aceb623c7b79be
 
 build:
   number: 0
